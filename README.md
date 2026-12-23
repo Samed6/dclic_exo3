@@ -81,11 +81,6 @@ flutter test
 
 7 tests : le modèle (`toMap`, `fromFirestore`), le contrôleur (ajout, lecture du flux, modification, suppression) et le formulaire d'ajout (champs vides refusés, ajout réussi). Ils utilisent une fausse base Firestore en mémoire, donc pas besoin d'internet.
 
-## Remarques
-
-- La base est en **mode test** : tout le monde peut lire et écrire pendant 30 jours. C'est suffisant pour l'exercice, mais pour une vraie application il faudrait des règles de sécurité et une authentification.
-- Les boutons TEL, MAIL et PARTAGE de l'accueil sont décoratifs.
-
 ## Crédits des images
 
 Photos libres de droits (domaine public) venant de Wikimedia Commons :
