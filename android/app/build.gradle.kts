@@ -8,8 +8,7 @@ plugins {
 android {
     namespace = "com.example.activite_firebase"
     compileSdk = flutter.compileSdkVersion
-    // NDK deja installe sur mon PC
-    ndkVersion = "30.0.16248370"
+    ndkVersion = flutter.ndkVersion
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
